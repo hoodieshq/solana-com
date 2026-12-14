@@ -109,7 +109,7 @@
     "autoprefixer": "^10.4.27",
     "codama": "1.11.0",
     "jsdom": "^26.1.0",
-    "postcss": "^8.4.49",
+    "postcss": "^8.5.23",
     "postcss-preset-env": "^10.0.9",
     "tailwindcss": "^3.4.19",
     "ts-loader": "^9.5.7",
